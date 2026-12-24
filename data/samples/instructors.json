@@ -1,0 +1,14 @@
+[
+  {
+    "_id": "instructor001",
+    "fullName": "Kulash Talapiden",
+    "email": "Kulash@example.com",
+    "department": "Web2"
+  },
+  {
+    "_id": "instructor002",
+    "fullName": "Symbat Nurgaliyeva",
+    "email": "Symbat@example.com",
+    "department": "NoSQL"
+  }
+]

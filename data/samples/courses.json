@@ -1,0 +1,135 @@
+[
+  {
+    "_id": "course001",
+    "title": "Web Technologies",
+    "description": "University learning course about web development.",
+    "instructorId": "instructor001",
+    "lectures": [
+      {
+        "lectureNumber": 1,
+        "title": "Introduction to HTML",
+        "quiz": {
+          "title": "HTML Quiz",
+          "questionsCount": 10
+        },
+        "liveCoding": {
+          "title": "HTML Practice",
+          "language": "HTML"
+        }
+      },
+      {
+        "lectureNumber": 2,
+        "title": "Introduction to CSS",
+        "quiz": {
+          "title": "CSS Quiz",
+          "questionsCount": 10
+        },
+        "liveCoding": {
+          "title": "CSS Practice",
+          "language": "CSS"
+        }
+      },
+      {
+        "lectureNumber": 3,
+        "title": "JavaScript Basics",
+        "quiz": {
+          "title": "JavaScript Quiz",
+          "questionsCount": 10
+        },
+        "liveCoding": {
+          "title": "JavaScript Practice",
+          "language": "JavaScript"
+        }
+      },
+      {
+        "lectureNumber": 4,
+        "title": "DOM Manipulation",
+        "quiz": {
+          "title": "DOM Quiz",
+          "questionsCount": 10
+        },
+        "liveCoding": {
+          "title": "DOM Practice",
+          "language": "JavaScript"
+        }
+      },
+      {
+        "lectureNumber": 5,
+        "title": "Bootstrap",
+        "quiz": {
+          "title": "Bootstrap Quiz",
+          "questionsCount": 10
+        },
+        "liveCoding": {
+          "title": "Bootstrap Practice",
+          "language": "HTML"
+        }
+      },
+      {
+        "lectureNumber": 6,
+        "title": "Responsive Design",
+        "quiz": {
+          "title": "Responsive Design Quiz",
+          "questionsCount": 10
+        },
+        "liveCoding": {
+          "title": "Responsive Layout Practice",
+          "language": "CSS"
+        }
+      },
+      {
+        "lectureNumber": 7,
+        "title": "jQuery",
+        "quiz": {
+          "title": "jQuery Quiz",
+          "questionsCount": 10
+        },
+        "liveCoding": {
+          "title": "jQuery Practice",
+          "language": "JavaScript"
+        }
+      },
+      {
+        "lectureNumber": 8,
+        "title": "Forms and Validation",
+        "quiz": {
+          "title": "Forms Quiz",
+          "questionsCount": 10
+        },
+        "liveCoding": {
+          "title": "Form Validation Practice",
+          "language": "JavaScript"
+        }
+      },
+      {
+        "lectureNumber": 9,
+        "title": "Web Application Architecture",
+        "quiz": {
+          "title": "Architecture Quiz",
+          "questionsCount": 10
+        },
+        "liveCoding": {
+          "title": "Application Structure Practice",
+          "language": "JavaScript"
+        }
+      },
+      {
+        "lectureNumber": 10,
+        "title": "Final Review",
+        "quiz": {
+          "title": "Final Review Quiz",
+          "questionsCount": 10
+        },
+        "liveCoding": {
+          "title": "Final Practice",
+          "language": "JavaScript"
+        }
+      }
+    ],
+    "finalTest": {
+      "title": "Web Technologies Final Test",
+      "questionsCount": 30,
+      "maxScore": 100
+    }
+  }
+]

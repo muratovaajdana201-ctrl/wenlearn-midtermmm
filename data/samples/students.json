@@ -1,0 +1,16 @@
+[
+  {
+    "_id": "student001",
+    "fullName": "Muratova Aidana",
+    "email": "muratova@example.com",
+    "group": "SE-2539",
+    "createdAt": "2026-12-24T10:00:00Z"
+  },
+  {
+    "_id": "student002",
+    "fullName": "Khanzada Nyshanbek",
+    "email": "khanzada@example.com",
+    "group": "SE-2539",
+    "createdAt": "2026-12-24T11:00:00Z"
+  }
+]
