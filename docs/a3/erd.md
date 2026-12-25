@@ -12,23 +12,23 @@ erDiagram
     COURSES ||--o{ SUBMISSIONS : contains
 
     INSTRUCTORS {
-        ObjectId _id
+        String _id
         string fullName
         string email
         string department
     }
 
     COURSES {
-        ObjectId _id
+        String _id
         string title
         string description
-        ObjectId instructorId
+        String instructorId
         array lectures
         object finalTest
     }
 
     STUDENTS {
-        ObjectId _id
+        String _id
         string fullName
         string email
         string group
@@ -36,17 +36,17 @@ erDiagram
     }
 
     ENROLLMENTS {
-        ObjectId _id
-        ObjectId studentId
-        ObjectId courseId
+        String _id
+        String studentId
+        String courseId
         date enrolledAt
         string status
     }
 
     SUBMISSIONS {
-        ObjectId _id
-        ObjectId studentId
-        ObjectId courseId
+        String _id
+        String studentId
+        String courseId
         string taskType
         string taskTitle
         number score

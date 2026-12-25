@@ -27,7 +27,7 @@ Lectures and the final test are embedded inside the Courses collection. They bel
 
 ## Referencing
 
-Students, instructors, courses, enrollments, and submissions are connected using ObjectId references. This avoids unnecessary duplication of data.
+Students, instructors, courses, enrollments, and submissions are connected using String-based ID references. This avoids unnecessary duplication of data and ensures consistency with the sample JSON documents.
 
 ## Collection Overview
 
