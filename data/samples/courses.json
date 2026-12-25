@@ -1,133 +1,130 @@
+
 [
   {
     "_id": "course001",
-    "title": "Web Technologies",
-    "description": "University learning course about web development.",
+    "title": "Web Technologies-1",
+    "description": "University course covering HTML, CSS, responsive design, Bootstrap, JavaScript and jQuery.",
     "instructorId": "instructor001",
     "lectures": [
       {
         "lectureNumber": 1,
-        "title": "Introduction to HTML",
+        "title": "HTML Basics",
         "quiz": {
-          "title": "HTML Quiz",
+          "title": "Quiz Week 1",
           "questionsCount": 10
         },
         "liveCoding": {
-          "title": "HTML Practice",
+          "title": "Live Coding Week 1",
           "language": "HTML"
         }
       },
       {
         "lectureNumber": 2,
-        "title": "Introduction to CSS",
+        "title": "CSS Basics",
         "quiz": {
-          "title": "CSS Quiz",
+          "title": "Quiz Week 2",
           "questionsCount": 10
         },
         "liveCoding": {
-          "title": "CSS Practice",
+          "title": "Live Coding Week 2",
           "language": "CSS"
         }
       },
       {
         "lectureNumber": 3,
-        "title": "JavaScript Basics",
+        "title": "Flexbox and Grid",
         "quiz": {
-          "title": "JavaScript Quiz",
+          "title": "Quiz Week 3",
           "questionsCount": 10
         },
         "liveCoding": {
-          "title": "JavaScript Practice",
-          "language": "JavaScript"
-        }
-      },
-      {
-        "lectureNumber": 4,
-        "title": "DOM Manipulation",
-        "quiz": {
-          "title": "DOM Quiz",
-          "questionsCount": 10
-        },
-        "liveCoding": {
-          "title": "DOM Practice",
-          "language": "JavaScript"
-        }
-      },
-      {
-        "lectureNumber": 5,
-        "title": "Bootstrap",
-        "quiz": {
-          "title": "Bootstrap Quiz",
-          "questionsCount": 10
-        },
-        "liveCoding": {
-          "title": "Bootstrap Practice",
-          "language": "HTML"
-        }
-      },
-      {
-        "lectureNumber": 6,
-        "title": "Responsive Design",
-        "quiz": {
-          "title": "Responsive Design Quiz",
-          "questionsCount": 10
-        },
-        "liveCoding": {
-          "title": "Responsive Layout Practice",
+          "title": "Live Coding Week 3",
           "language": "CSS"
         }
       },
       {
-        "lectureNumber": 7,
-        "title": "jQuery",
+        "lectureNumber": 4,
+        "title": "Bootstrap and Media Queries",
         "quiz": {
-          "title": "jQuery Quiz",
+          "title": "Quiz Week 4",
           "questionsCount": 10
         },
         "liveCoding": {
-          "title": "jQuery Practice",
+          "title": "Live Coding Week 4",
+          "language": "HTML/CSS"
+        }
+      },
+      {
+        "lectureNumber": 5,
+        "title": "Forms and Validation",
+        "quiz": {
+          "title": "Quiz Week 5",
+          "questionsCount": 10
+        },
+        "liveCoding": {
+          "title": "Live Coding Week 5",
+          "language": "HTML/JavaScript"
+        }
+      },
+      {
+        "lectureNumber": 6,
+        "title": "JavaScript Basics",
+        "quiz": {
+          "title": "Quiz Week 6",
+          "questionsCount": 10
+        },
+        "liveCoding": {
+          "title": "Live Coding Week 6",
+          "language": "JavaScript"
+        }
+      },
+      {
+        "lectureNumber": 7,
+        "title": "JavaScript DOM",
+        "quiz": {
+          "title": "Quiz Week 7",
+          "questionsCount": 10
+        },
+        "liveCoding": {
+          "title": "Live Coding Week 7",
           "language": "JavaScript"
         }
       },
       {
         "lectureNumber": 8,
-        "title": "Forms and Validation",
+        "title": "jQuery",
         "quiz": {
-          "title": "Forms Quiz",
+          "title": "Quiz Week 8",
           "questionsCount": 10
         },
         "liveCoding": {
-          "title": "Form Validation Practice",
+          "title": "Live Coding Week 8",
           "language": "JavaScript"
         }
       },
       {
         "lectureNumber": 9,
-        "title": "Web Application Architecture",
+        "title": "JavaScript Events and Objects",
         "quiz": {
-          "title": "Architecture Quiz",
+          "title": "Quiz Week 9",
           "questionsCount": 10
         },
         "liveCoding": {
-          "title": "Application Structure Practice",
+          "title": "Live Coding Week 9",
           "language": "JavaScript"
         }
       },
       {
         "lectureNumber": 10,
-        "title": "Final Review",
+        "title": "Asynchronous JavaScript",
         "quiz": {
-          "title": "Final Review Quiz",
+          "title": "Quiz Week 10",
           "questionsCount": 10
-        },
-        "liveCoding": {
-          "title": "Final Practice",
-          "language": "JavaScript"
         }
       }
     ],
     "finalTest": {
-      "title": "Web Technologies Final Test",
+      "title": "Web Technologies-1 Final Test",
       "questionsCount": 30,
       "maxScore": 100
     }
