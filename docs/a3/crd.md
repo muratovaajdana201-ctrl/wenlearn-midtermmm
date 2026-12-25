@@ -23,7 +23,8 @@ flowchart LR
         C -->|"Embedded: 1 to 1"| F
     end
 
-    E["Enrollments<br/>_id: string<br/>studentId: string<br/>courseId: string<br/>enrolledAt<br/>status<br/>averageScore<br/>completedTasks"]
+  
+    E["Enrollments<br/>_id: string<br/>studentId: string<br/>courseId: string<br/>courseTitle: string<br/>enrolledAt<br/>status<br/>averageScore<br/>completedTasks"]
 
     SUB["Submissions<br/>_id: string<br/>studentId: string<br/>courseId: string<br/>taskType<br/>taskTitle<br/>score<br/>submittedAt"]
 

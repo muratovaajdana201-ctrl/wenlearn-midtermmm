@@ -1,85 +1,79 @@
+
 # WebLearn — MongoDB Design Patterns
 
-## 1. Embedding Pattern
+## 1. Computed Pattern
 
-The Embedding Pattern is used in the Courses collection.
+We use the Computed Pattern in our enrollments collection to store student progress.
 
-Lectures and the final test are stored directly inside the course document as embedded data.
+### Before
 
-**Example:**
 ```json
 {
-  "_id": "course001",
-  "title": "Web Technologies",
-  "lectures": [
-    {
-      "lectureNumber": 1,
-      "title": "Introduction to HTML"
-    },
-    {
-      "lectureNumber": 2,
-      "title": "Introduction to CSS"
-    }
-  ],
-  "finalTest": {
-    "title": "Web Technologies Final Test",
-    "questionsCount": 30
-  }
+  "_id": "enrollment001",
+  "studentId": "student001",
+  "courseId": "course001"
 }
 ```
 
-**Reason:**
+### After
 
-Lectures and the final test belong to one course. They are usually accessed together with course information. Embedding reduces the need for additional queries.
-
-## 2. Referencing Pattern
-
-The Referencing Pattern connects different collections using IDs.
-
-For example:
-- `instructorId` connects Courses with Instructors.
-- `studentId` connects Enrollments and Submissions with Students.
-- `courseId` connects Enrollments and Submissions with Courses.
-
-**Example:**
 ```json
 {
   "_id": "enrollment001",
   "studentId": "student001",
   "courseId": "course001",
-  "status": "active"
+  "averageScore": 87.5,
+  "completedTasks": 2
 }
 ```
 
-**Reason:**
+The average score is calculated from two submissions:
 
-Students can enroll in different courses, and courses can have many students. References avoid unnecessary duplication of student and course information.
+(90 + 85) / 2 = 87.5
 
-## 3. Computed Pattern
+Optimized operation: viewing student progress, estimated at 200 requests per day.
 
-The Computed Pattern stores previously calculated values to make frequent reads faster.
+Advantage: we can display progress without recalculating the scores every time.
 
-In WebLearn, the Enrollments collection stores:
-- `averageScore`
-- `completedTasks`
+Trade-off: when a submission is added, updated or removed, we must update the calculated values in the enrollment document.
 
-**Example:**
+## 2. Extended Reference Pattern
+
+We use the Extended Reference Pattern to store a copy of the course title inside an enrollment document.
+
+### Before
+
 ```json
 {
   "_id": "enrollment001",
   "studentId": "student001",
   "courseId": "course001",
-  "averageScore": 85,
-  "completedTasks": 12
+  "averageScore": 87.5,
+  "completedTasks": 2
 }
 ```
 
-**Reason:**
+### After
 
-The platform can display a student's progress without calculating the average score and completed task count every time.
+```json
+{
+  "_id": "enrollment001",
+  "studentId": "student001",
+  "courseId": "course001",
+  "courseTitle": "Web Technologies-1",
+  "averageScore": 87.5,
+  "completedTasks": 2
+}
+```
 
-These values must be updated when a student submits a new task or receives a new score.
+Optimized operation: viewing student progress with the course title.
+
+Advantage: we can retrieve the course title and student progress in one query without using $lookup.
+
+Trade-off: the course title is duplicated. If the original title changes, we must also update its copies in enrollments.
 
 ## Conclusion
 
-WebLearn uses three MongoDB design patterns. Embedding stores course-related information together. Referencing connects separate collections without unnecessary duplication. The Computed Pattern improves progress-reading performance by storing calculated values. Together, these patterns support the main operations of the university learning platform.
+We selected these two patterns because students frequently need to view their progress. The Computed Pattern avoids repeated calculations, while the Extended Reference Pattern reduces additional queries.
+
+The original submissions and courses collections remain the main sources of data. The application must keep the copied and calculated values consistent.
