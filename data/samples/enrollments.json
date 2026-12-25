@@ -3,18 +3,22 @@
     "_id": "enrollment001",
     "studentId": "student001",
     "courseId": "course001",
-    "enrolledAt": "2026-12-20T09:00:00Z",
+    "enrolledAt": {
+      "$date": "2026-12-20T09:00:00Z"
+    },
     "status": "active",
-    "averageScore": 85,
-    "completedTasks": 12
+    "averageScore": 87.5,
+    "completedTasks": 2
   },
   {
     "_id": "enrollment002",
     "studentId": "student002",
     "courseId": "course001",
-    "enrolledAt": "2026-12-21T10:00:00Z",
+    "enrolledAt": {
+      "$date": "2026-12-21T10:00:00Z"
+    },
     "status": "active",
-    "averageScore": 92,
-    "completedTasks": 15
+    "averageScore": 95,
+    "completedTasks": 1
   }
 ]

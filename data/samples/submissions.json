@@ -4,26 +4,32 @@
     "studentId": "student001",
     "courseId": "course001",
     "taskType": "Quiz",
-    "taskTitle": "HTML Quiz",
+    "taskTitle": "Quiz Week 1",
     "score": 90,
-    "submittedAt": "2026-12-22T10:30:00Z"
+    "submittedAt": {
+      "$date": "2026-12-22T10:30:00Z"
+    }
   },
   {
     "_id": "submission002",
     "studentId": "student001",
     "courseId": "course001",
     "taskType": "Live Coding",
-    "taskTitle": "HTML Practice",
+    "taskTitle": "Live Coding Week 1",
     "score": 85,
-    "submittedAt": "2026-12-22T11:00:00Z"
+    "submittedAt": {
+      "$date": "2026-12-22T11:00:00Z"
+    }
   },
   {
     "_id": "submission003",
     "studentId": "student002",
     "courseId": "course001",
     "taskType": "Final Test",
-    "taskTitle": "Web Technologies Final Test",
+    "taskTitle": "Web Technologies-1 Final Test",
     "score": 95,
-    "submittedAt": "2026-12-23T09:00:00Z"
+    "submittedAt": {
+      "$date": "2026-12-23T09:00:00Z"
+    }
   }
 ]

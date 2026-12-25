@@ -11,7 +11,7 @@
         "title": "HTML Basics",
         "quiz": {
           "title": "Quiz Week 1",
-          "questionsCount": 10
+          "questionsCount": 13
         },
         "liveCoding": {
           "title": "Live Coding Week 1",
@@ -47,7 +47,7 @@
         "title": "Bootstrap and Media Queries",
         "quiz": {
           "title": "Quiz Week 4",
-          "questionsCount": 10
+          "questionsCount": 11
         },
         "liveCoding": {
           "title": "Live Coding Week 4",
@@ -71,7 +71,7 @@
         "title": "JavaScript Basics",
         "quiz": {
           "title": "Quiz Week 6",
-          "questionsCount": 10
+          "questionsCount": 11
         },
         "liveCoding": {
           "title": "Live Coding Week 6",
@@ -95,7 +95,7 @@
         "title": "jQuery",
         "quiz": {
           "title": "Quiz Week 8",
-          "questionsCount": 10
+          "questionsCount": 11
         },
         "liveCoding": {
           "title": "Live Coding Week 8",
@@ -107,7 +107,7 @@
         "title": "JavaScript Events and Objects",
         "quiz": {
           "title": "Quiz Week 9",
-          "questionsCount": 10
+          "questionsCount": 11
         },
         "liveCoding": {
           "title": "Live Coding Week 9",
@@ -119,7 +119,7 @@
         "title": "Asynchronous JavaScript",
         "quiz": {
           "title": "Quiz Week 10",
-          "questionsCount": 10
+          "questionsCount": 11
         }
       }
     ],

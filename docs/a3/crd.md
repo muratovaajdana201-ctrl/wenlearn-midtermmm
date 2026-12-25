@@ -1,38 +1,56 @@
 
 # WebLearn — Collection Relationship Diagram (CRD)
 
-## MongoDB Collections
-
 ```mermaid
-flowchart TD
-    I["Instructors Collection"]
-    C["Courses Collection"]
-    S["Students Collection"]
-    E["Enrollments Collection"]
-    SUB["Submissions Collection"]
+flowchart LR
+    I["Instructors<br/>_id: string<br/>fullName<br/>email<br/>department"]
+    S["Students<br/>_id: string<br/>fullName<br/>email<br/>group<br/>createdAt"]
 
-    I -->|"instructorId reference"| C
-    S -->|"studentId reference"| E
-    C -->|"courseId reference"| E
-    S -->|"studentId reference"| SUB
-    C -->|"courseId reference"| SUB
+    subgraph COURSES["Courses Collection"]
+        C["Course document<br/>_id: string<br/>title<br/>description<br/>instructorId: string"]
 
-    C -->|"Embedded lectures array"| L["Lectures"]
-    C -->|"Embedded finalTest"| F["Final Test"]
+        L["lectures array<br/>10 embedded documents<br/>lectureNumber<br/>title"]
+
+        Q["quiz object<br/>title<br/>questionsCount"]
+
+        LC["liveCoding object<br/>title<br/>language<br/>Weeks 1–9"]
+
+        F["finalTest object<br/>title<br/>questionsCount<br/>maxScore"]
+
+        C -->|"Embedded: 1 to 10"| L
+        L -->|"Embedded: 1 to 1"| Q
+        L -->|"Embedded: 1 to 0 or 1"| LC
+        C -->|"Embedded: 1 to 1"| F
+    end
+
+    E["Enrollments<br/>_id: string<br/>studentId: string<br/>courseId: string<br/>enrolledAt<br/>status<br/>averageScore<br/>completedTasks"]
+
+    SUB["Submissions<br/>_id: string<br/>studentId: string<br/>courseId: string<br/>taskType<br/>taskTitle<br/>score<br/>submittedAt"]
+
+    C -->|"N:1 instructorId"| I
+    E -->|"N:1 studentId"| S
+    E -->|"N:1 courseId"| C
+    SUB -->|"N:1 studentId"| S
+    SUB -->|"N:1 courseId"| C
 ```
 
 ## Embedding
 
-Lectures and the final test are embedded inside the Courses collection. They belong to one course and are usually accessed together with course information.
+We embed lectures, quizzes, live coding sections and the final test inside the courses collection because they belong to the same course and are frequently accessed together. The array is limited to ten lectures.
 
 ## Referencing
 
-Students, instructors, courses, enrollments, and submissions are connected using String-based ID references. This avoids unnecessary duplication of data and ensures consistency with the sample JSON documents.
+We use String-based references to connect students, instructors, courses, enrollments and submissions. These documents can be accessed and updated independently.
 
-## Collection Overview
+## Growth Control
 
-- Students: stores student information.
-- Instructors: stores instructor information.
-- Courses: stores course details, lectures, and final test.
-- Enrollments: connects students with courses.
-- Submissions: stores student task results.
+Submissions are stored in a separate collection because their number grows as students complete assessments. We do not store an unlimited submissions array inside a student or course document.
+
+## Collections
+
+The database contains five collections:
+- students
+- instructors
+- courses
+- enrollments
+- submissions
