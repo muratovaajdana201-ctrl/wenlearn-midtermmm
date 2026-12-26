@@ -1,0 +1,14 @@
+[
+  {
+    "_id": "instructor001",
+    "fullName": "Demo Web Instructor",
+    "email": "instructor001@example.com",
+    "department": "Web2"
+  },
+  {
+    "_id": "instructor002",
+    "fullName": "Demo Database Instructor",
+    "email": "instructor002@example.com",
+    "department": "NoSQL"
+  }
+]

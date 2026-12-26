@@ -1,0 +1,3602 @@
+[
+  {
+    "_id": "enrollment001",
+    "studentId": "student001",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-12T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 83.67,
+    "completedTasks": 9
+  },
+  {
+    "_id": "enrollment002",
+    "studentId": "student002",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-11T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 67.75,
+    "completedTasks": 4
+  },
+  {
+    "_id": "enrollment003",
+    "studentId": "student003",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-30T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 85.5,
+    "completedTasks": 4
+  },
+  {
+    "_id": "enrollment004",
+    "studentId": "student004",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-04T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 47,
+    "completedTasks": 2
+  },
+  {
+    "_id": "enrollment005",
+    "studentId": "student005",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-14T00:00:00.000Z"
+    },
+    "status": "withdrawn",
+    "averageScore": 74.5,
+    "completedTasks": 4
+  },
+  {
+    "_id": "enrollment006",
+    "studentId": "student006",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-19T00:00:00.000Z"
+    },
+    "status": "withdrawn",
+    "averageScore": 66.33,
+    "completedTasks": 3
+  },
+  {
+    "_id": "enrollment007",
+    "studentId": "student007",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-20T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 64.57,
+    "completedTasks": 7
+  },
+  {
+    "_id": "enrollment008",
+    "studentId": "student008",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-30T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 84.8,
+    "completedTasks": 5
+  },
+  {
+    "_id": "enrollment009",
+    "studentId": "student009",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-17T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 66.67,
+    "completedTasks": 3
+  },
+  {
+    "_id": "enrollment010",
+    "studentId": "student010",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-14T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 55.68,
+    "completedTasks": 19
+  },
+  {
+    "_id": "enrollment011",
+    "studentId": "student011",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-18T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 68.83,
+    "completedTasks": 6
+  },
+  {
+    "_id": "enrollment012",
+    "studentId": "student012",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-21T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 84.71,
+    "completedTasks": 17
+  },
+  {
+    "_id": "enrollment013",
+    "studentId": "student013",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-04T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 63.78,
+    "completedTasks": 18
+  },
+  {
+    "_id": "enrollment014",
+    "studentId": "student014",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-13T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 61.42,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment015",
+    "studentId": "student015",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-27T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 83.67,
+    "completedTasks": 3
+  },
+  {
+    "_id": "enrollment016",
+    "studentId": "student016",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-30T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 71.33,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment017",
+    "studentId": "student017",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-25T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 83.11,
+    "completedTasks": 9
+  },
+  {
+    "_id": "enrollment018",
+    "studentId": "student018",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-17T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 82.67,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment019",
+    "studentId": "student019",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-21T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 79.18,
+    "completedTasks": 11
+  },
+  {
+    "_id": "enrollment020",
+    "studentId": "student020",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-08T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 53.74,
+    "completedTasks": 19
+  },
+  {
+    "_id": "enrollment021",
+    "studentId": "student021",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-04T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 75.33,
+    "completedTasks": 9
+  },
+  {
+    "_id": "enrollment022",
+    "studentId": "student022",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-25T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 56.53,
+    "completedTasks": 17
+  },
+  {
+    "_id": "enrollment023",
+    "studentId": "student023",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-19T00:00:00.000Z"
+    },
+    "status": "completed",
+    "averageScore": 65.9,
+    "completedTasks": 20
+  },
+  {
+    "_id": "enrollment024",
+    "studentId": "student024",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-07T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 69.33,
+    "completedTasks": 18
+  },
+  {
+    "_id": "enrollment025",
+    "studentId": "student025",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-17T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 74.88,
+    "completedTasks": 16
+  },
+  {
+    "_id": "enrollment026",
+    "studentId": "student026",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-29T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 84.33,
+    "completedTasks": 9
+  },
+  {
+    "_id": "enrollment027",
+    "studentId": "student027",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-12T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 63.73,
+    "completedTasks": 15
+  },
+  {
+    "_id": "enrollment028",
+    "studentId": "student028",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-24T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 54.94,
+    "completedTasks": 18
+  },
+  {
+    "_id": "enrollment029",
+    "studentId": "student029",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-07T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 84.75,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment030",
+    "studentId": "student030",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-14T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 69.58,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment031",
+    "studentId": "student031",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-28T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 70.73,
+    "completedTasks": 11
+  },
+  {
+    "_id": "enrollment032",
+    "studentId": "student032",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-08T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 72.83,
+    "completedTasks": 18
+  },
+  {
+    "_id": "enrollment033",
+    "studentId": "student033",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-06T00:00:00.000Z"
+    },
+    "status": "withdrawn",
+    "averageScore": 82.33,
+    "completedTasks": 3
+  },
+  {
+    "_id": "enrollment034",
+    "studentId": "student034",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-29T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 60.44,
+    "completedTasks": 9
+  },
+  {
+    "_id": "enrollment035",
+    "studentId": "student035",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-18T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 77.58,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment036",
+    "studentId": "student036",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-18T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 79.5,
+    "completedTasks": 2
+  },
+  {
+    "_id": "enrollment037",
+    "studentId": "student037",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-10T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 72.68,
+    "completedTasks": 19
+  },
+  {
+    "_id": "enrollment038",
+    "studentId": "student038",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-25T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 72.5,
+    "completedTasks": 2
+  },
+  {
+    "_id": "enrollment039",
+    "studentId": "student039",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-02T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 60.2,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment040",
+    "studentId": "student040",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-17T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 59.5,
+    "completedTasks": 8
+  },
+  {
+    "_id": "enrollment041",
+    "studentId": "student041",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-08T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 83.5,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment042",
+    "studentId": "student042",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-20T00:00:00.000Z"
+    },
+    "status": "withdrawn",
+    "averageScore": 98,
+    "completedTasks": 3
+  },
+  {
+    "_id": "enrollment043",
+    "studentId": "student043",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-21T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 68.56,
+    "completedTasks": 16
+  },
+  {
+    "_id": "enrollment044",
+    "studentId": "student044",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-06T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 67.25,
+    "completedTasks": 4
+  },
+  {
+    "_id": "enrollment045",
+    "studentId": "student045",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-26T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 67.25,
+    "completedTasks": 4
+  },
+  {
+    "_id": "enrollment046",
+    "studentId": "student046",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-04T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 77.95,
+    "completedTasks": 19
+  },
+  {
+    "_id": "enrollment047",
+    "studentId": "student047",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-14T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 85.13,
+    "completedTasks": 16
+  },
+  {
+    "_id": "enrollment048",
+    "studentId": "student048",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-15T00:00:00.000Z"
+    },
+    "status": "completed",
+    "averageScore": 85.75,
+    "completedTasks": 20
+  },
+  {
+    "_id": "enrollment049",
+    "studentId": "student049",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-20T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 73.63,
+    "completedTasks": 8
+  },
+  {
+    "_id": "enrollment050",
+    "studentId": "student050",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-10T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 63.25,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment051",
+    "studentId": "student051",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-28T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 58.71,
+    "completedTasks": 7
+  },
+  {
+    "_id": "enrollment052",
+    "studentId": "student052",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-25T00:00:00.000Z"
+    },
+    "status": "withdrawn",
+    "averageScore": 66,
+    "completedTasks": 2
+  },
+  {
+    "_id": "enrollment053",
+    "studentId": "student053",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-11T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 86.86,
+    "completedTasks": 7
+  },
+  {
+    "_id": "enrollment054",
+    "studentId": "student054",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-16T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 81.17,
+    "completedTasks": 18
+  },
+  {
+    "_id": "enrollment055",
+    "studentId": "student055",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-30T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 51.75,
+    "completedTasks": 16
+  },
+  {
+    "_id": "enrollment056",
+    "studentId": "student056",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-09T00:00:00.000Z"
+    },
+    "status": "completed",
+    "averageScore": 72.8,
+    "completedTasks": 20
+  },
+  {
+    "_id": "enrollment057",
+    "studentId": "student057",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-03T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 76.57,
+    "completedTasks": 14
+  },
+  {
+    "_id": "enrollment058",
+    "studentId": "student058",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-21T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 58.67,
+    "completedTasks": 15
+  },
+  {
+    "_id": "enrollment059",
+    "studentId": "student059",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-28T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 87,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment060",
+    "studentId": "student060",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-19T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 79.5,
+    "completedTasks": 2
+  },
+  {
+    "_id": "enrollment061",
+    "studentId": "student061",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-09T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 86.77,
+    "completedTasks": 13
+  },
+  {
+    "_id": "enrollment062",
+    "studentId": "student062",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-11T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 81.08,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment063",
+    "studentId": "student063",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-10T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 77.78,
+    "completedTasks": 18
+  },
+  {
+    "_id": "enrollment064",
+    "studentId": "student064",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-16T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 81.25,
+    "completedTasks": 16
+  },
+  {
+    "_id": "enrollment065",
+    "studentId": "student065",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-15T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 58.14,
+    "completedTasks": 14
+  },
+  {
+    "_id": "enrollment066",
+    "studentId": "student066",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-22T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 53.83,
+    "completedTasks": 18
+  },
+  {
+    "_id": "enrollment067",
+    "studentId": "student067",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-19T00:00:00.000Z"
+    },
+    "status": "completed",
+    "averageScore": 69.5,
+    "completedTasks": 20
+  },
+  {
+    "_id": "enrollment068",
+    "studentId": "student068",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-04T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 49.67,
+    "completedTasks": 18
+  },
+  {
+    "_id": "enrollment069",
+    "studentId": "student069",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-07T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 73.05,
+    "completedTasks": 19
+  },
+  {
+    "_id": "enrollment070",
+    "studentId": "student070",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-02T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 80.4,
+    "completedTasks": 15
+  },
+  {
+    "_id": "enrollment071",
+    "studentId": "student071",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-13T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 84,
+    "completedTasks": 11
+  },
+  {
+    "_id": "enrollment072",
+    "studentId": "student072",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-16T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 51.64,
+    "completedTasks": 11
+  },
+  {
+    "_id": "enrollment073",
+    "studentId": "student073",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-17T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 65.32,
+    "completedTasks": 19
+  },
+  {
+    "_id": "enrollment074",
+    "studentId": "student074",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-06T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 54.22,
+    "completedTasks": 18
+  },
+  {
+    "_id": "enrollment075",
+    "studentId": "student075",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-08T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 60.83,
+    "completedTasks": 6
+  },
+  {
+    "_id": "enrollment076",
+    "studentId": "student076",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-19T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 56.11,
+    "completedTasks": 9
+  },
+  {
+    "_id": "enrollment077",
+    "studentId": "student077",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-07T00:00:00.000Z"
+    },
+    "status": "withdrawn",
+    "averageScore": 87,
+    "completedTasks": 2
+  },
+  {
+    "_id": "enrollment078",
+    "studentId": "student078",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-16T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 75.13,
+    "completedTasks": 8
+  },
+  {
+    "_id": "enrollment079",
+    "studentId": "student079",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-07T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 69.11,
+    "completedTasks": 19
+  },
+  {
+    "_id": "enrollment080",
+    "studentId": "student080",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-28T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 82.73,
+    "completedTasks": 11
+  },
+  {
+    "_id": "enrollment081",
+    "studentId": "student081",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-02T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 88.8,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment082",
+    "studentId": "student082",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-10T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 56.57,
+    "completedTasks": 14
+  },
+  {
+    "_id": "enrollment083",
+    "studentId": "student083",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-11T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 74.08,
+    "completedTasks": 13
+  },
+  {
+    "_id": "enrollment084",
+    "studentId": "student084",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-25T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 66.67,
+    "completedTasks": 3
+  },
+  {
+    "_id": "enrollment085",
+    "studentId": "student085",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-12T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 75.08,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment086",
+    "studentId": "student086",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-15T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 86.4,
+    "completedTasks": 5
+  },
+  {
+    "_id": "enrollment087",
+    "studentId": "student087",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-17T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 65.33,
+    "completedTasks": 3
+  },
+  {
+    "_id": "enrollment088",
+    "studentId": "student088",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-23T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 70.06,
+    "completedTasks": 17
+  },
+  {
+    "_id": "enrollment089",
+    "studentId": "student089",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-02T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 60.91,
+    "completedTasks": 11
+  },
+  {
+    "_id": "enrollment090",
+    "studentId": "student090",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-02T00:00:00.000Z"
+    },
+    "status": "completed",
+    "averageScore": 72.35,
+    "completedTasks": 20
+  },
+  {
+    "_id": "enrollment091",
+    "studentId": "student091",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-11T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 87,
+    "completedTasks": 2
+  },
+  {
+    "_id": "enrollment092",
+    "studentId": "student092",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-23T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 74.13,
+    "completedTasks": 16
+  },
+  {
+    "_id": "enrollment093",
+    "studentId": "student093",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-29T00:00:00.000Z"
+    },
+    "status": "withdrawn",
+    "averageScore": 51.67,
+    "completedTasks": 3
+  },
+  {
+    "_id": "enrollment094",
+    "studentId": "student094",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-17T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 58,
+    "completedTasks": 5
+  },
+  {
+    "_id": "enrollment095",
+    "studentId": "student095",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-22T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 63.5,
+    "completedTasks": 2
+  },
+  {
+    "_id": "enrollment096",
+    "studentId": "student096",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-18T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 81.9,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment097",
+    "studentId": "student097",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-17T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 67.68,
+    "completedTasks": 19
+  },
+  {
+    "_id": "enrollment098",
+    "studentId": "student098",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-05T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 75,
+    "completedTasks": 8
+  },
+  {
+    "_id": "enrollment099",
+    "studentId": "student099",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-25T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 78.67,
+    "completedTasks": 18
+  },
+  {
+    "_id": "enrollment100",
+    "studentId": "student100",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-18T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 64.91,
+    "completedTasks": 11
+  },
+  {
+    "_id": "enrollment101",
+    "studentId": "student101",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-29T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 74.43,
+    "completedTasks": 14
+  },
+  {
+    "_id": "enrollment102",
+    "studentId": "student102",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-17T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 73.38,
+    "completedTasks": 8
+  },
+  {
+    "_id": "enrollment103",
+    "studentId": "student103",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-29T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 64.53,
+    "completedTasks": 19
+  },
+  {
+    "_id": "enrollment104",
+    "studentId": "student104",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-04T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 81.1,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment105",
+    "studentId": "student105",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-27T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 83.13,
+    "completedTasks": 8
+  },
+  {
+    "_id": "enrollment106",
+    "studentId": "student106",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-30T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 61.75,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment107",
+    "studentId": "student107",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-01T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 63.6,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment108",
+    "studentId": "student108",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-25T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 62.27,
+    "completedTasks": 11
+  },
+  {
+    "_id": "enrollment109",
+    "studentId": "student109",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-04T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 90.72,
+    "completedTasks": 18
+  },
+  {
+    "_id": "enrollment110",
+    "studentId": "student110",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-08T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 53.31,
+    "completedTasks": 13
+  },
+  {
+    "_id": "enrollment111",
+    "studentId": "student111",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-10T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 90,
+    "completedTasks": 5
+  },
+  {
+    "_id": "enrollment112",
+    "studentId": "student112",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-21T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 80.07,
+    "completedTasks": 14
+  },
+  {
+    "_id": "enrollment113",
+    "studentId": "student113",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-02T00:00:00.000Z"
+    },
+    "status": "withdrawn",
+    "averageScore": 66,
+    "completedTasks": 2
+  },
+  {
+    "_id": "enrollment114",
+    "studentId": "student114",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-20T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 85.5,
+    "completedTasks": 4
+  },
+  {
+    "_id": "enrollment115",
+    "studentId": "student115",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-17T00:00:00.000Z"
+    },
+    "status": "withdrawn",
+    "averageScore": 84.25,
+    "completedTasks": 4
+  },
+  {
+    "_id": "enrollment116",
+    "studentId": "student116",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-06T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 84.3,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment117",
+    "studentId": "student117",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-06T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 71.18,
+    "completedTasks": 11
+  },
+  {
+    "_id": "enrollment118",
+    "studentId": "student118",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-04T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 79.35,
+    "completedTasks": 17
+  },
+  {
+    "_id": "enrollment119",
+    "studentId": "student119",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-03T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 80,
+    "completedTasks": 5
+  },
+  {
+    "_id": "enrollment120",
+    "studentId": "student120",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-16T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 60.5,
+    "completedTasks": 6
+  },
+  {
+    "_id": "enrollment121",
+    "studentId": "student121",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-19T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 63.92,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment122",
+    "studentId": "student122",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-07T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 86.8,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment123",
+    "studentId": "student123",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-21T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 79.61,
+    "completedTasks": 18
+  },
+  {
+    "_id": "enrollment124",
+    "studentId": "student124",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-27T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 79.47,
+    "completedTasks": 17
+  },
+  {
+    "_id": "enrollment125",
+    "studentId": "student125",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-25T00:00:00.000Z"
+    },
+    "status": "completed",
+    "averageScore": 89.4,
+    "completedTasks": 20
+  },
+  {
+    "_id": "enrollment126",
+    "studentId": "student126",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-30T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 66.8,
+    "completedTasks": 5
+  },
+  {
+    "_id": "enrollment127",
+    "studentId": "student127",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-11T00:00:00.000Z"
+    },
+    "status": "withdrawn",
+    "averageScore": 59.5,
+    "completedTasks": 2
+  },
+  {
+    "_id": "enrollment128",
+    "studentId": "student128",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-09T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 76.6,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment129",
+    "studentId": "student129",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-27T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 85.88,
+    "completedTasks": 8
+  },
+  {
+    "_id": "enrollment130",
+    "studentId": "student130",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-04T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 66.7,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment131",
+    "studentId": "student131",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-16T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 60.82,
+    "completedTasks": 11
+  },
+  {
+    "_id": "enrollment132",
+    "studentId": "student132",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-23T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 87.67,
+    "completedTasks": 6
+  },
+  {
+    "_id": "enrollment133",
+    "studentId": "student133",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-30T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 67.6,
+    "completedTasks": 15
+  },
+  {
+    "_id": "enrollment134",
+    "studentId": "student134",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-08T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 82.57,
+    "completedTasks": 14
+  },
+  {
+    "_id": "enrollment135",
+    "studentId": "student135",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-24T00:00:00.000Z"
+    },
+    "status": "completed",
+    "averageScore": 68.15,
+    "completedTasks": 20
+  },
+  {
+    "_id": "enrollment136",
+    "studentId": "student136",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-19T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 54.94,
+    "completedTasks": 16
+  },
+  {
+    "_id": "enrollment137",
+    "studentId": "student137",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-11T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 86.44,
+    "completedTasks": 18
+  },
+  {
+    "_id": "enrollment138",
+    "studentId": "student138",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-02T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 64.6,
+    "completedTasks": 5
+  },
+  {
+    "_id": "enrollment139",
+    "studentId": "student139",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-20T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 60.17,
+    "completedTasks": 6
+  },
+  {
+    "_id": "enrollment140",
+    "studentId": "student140",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-02T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 65.7,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment141",
+    "studentId": "student141",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-08T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 75.18,
+    "completedTasks": 17
+  },
+  {
+    "_id": "enrollment142",
+    "studentId": "student142",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-27T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 67.25,
+    "completedTasks": 4
+  },
+  {
+    "_id": "enrollment143",
+    "studentId": "student143",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-24T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 81.38,
+    "completedTasks": 13
+  },
+  {
+    "_id": "enrollment144",
+    "studentId": "student144",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-29T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 85.58,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment145",
+    "studentId": "student145",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-20T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 80,
+    "completedTasks": 15
+  },
+  {
+    "_id": "enrollment146",
+    "studentId": "student146",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-10T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 84,
+    "completedTasks": 6
+  },
+  {
+    "_id": "enrollment147",
+    "studentId": "student147",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-06T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 56.14,
+    "completedTasks": 7
+  },
+  {
+    "_id": "enrollment148",
+    "studentId": "student148",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-13T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 69.5,
+    "completedTasks": 6
+  },
+  {
+    "_id": "enrollment149",
+    "studentId": "student149",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-16T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 69.5,
+    "completedTasks": 14
+  },
+  {
+    "_id": "enrollment150",
+    "studentId": "student150",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-25T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 83.86,
+    "completedTasks": 14
+  },
+  {
+    "_id": "enrollment151",
+    "studentId": "student151",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-07T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 74.56,
+    "completedTasks": 18
+  },
+  {
+    "_id": "enrollment152",
+    "studentId": "student152",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-17T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 74.71,
+    "completedTasks": 7
+  },
+  {
+    "_id": "enrollment153",
+    "studentId": "student153",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-20T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 72.8,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment154",
+    "studentId": "student154",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-01T00:00:00.000Z"
+    },
+    "status": "withdrawn",
+    "averageScore": 62.67,
+    "completedTasks": 3
+  },
+  {
+    "_id": "enrollment155",
+    "studentId": "student155",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-08T00:00:00.000Z"
+    },
+    "status": "completed",
+    "averageScore": 87.9,
+    "completedTasks": 20
+  },
+  {
+    "_id": "enrollment156",
+    "studentId": "student156",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-29T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 64.57,
+    "completedTasks": 7
+  },
+  {
+    "_id": "enrollment157",
+    "studentId": "student157",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-13T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 53.33,
+    "completedTasks": 3
+  },
+  {
+    "_id": "enrollment158",
+    "studentId": "student158",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-27T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 66,
+    "completedTasks": 4
+  },
+  {
+    "_id": "enrollment159",
+    "studentId": "student159",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-11T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 70.75,
+    "completedTasks": 16
+  },
+  {
+    "_id": "enrollment160",
+    "studentId": "student160",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-01T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 54.5,
+    "completedTasks": 8
+  },
+  {
+    "_id": "enrollment161",
+    "studentId": "student161",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-18T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 68.83,
+    "completedTasks": 6
+  },
+  {
+    "_id": "enrollment162",
+    "studentId": "student162",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-12T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 84.25,
+    "completedTasks": 16
+  },
+  {
+    "_id": "enrollment163",
+    "studentId": "student163",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-12T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 60,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment164",
+    "studentId": "student164",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-22T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 64.5,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment165",
+    "studentId": "student165",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-16T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 52.82,
+    "completedTasks": 11
+  },
+  {
+    "_id": "enrollment166",
+    "studentId": "student166",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-05T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 58.56,
+    "completedTasks": 9
+  },
+  {
+    "_id": "enrollment167",
+    "studentId": "student167",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-19T00:00:00.000Z"
+    },
+    "status": "withdrawn",
+    "averageScore": 60.25,
+    "completedTasks": 4
+  },
+  {
+    "_id": "enrollment168",
+    "studentId": "student168",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-14T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 82.31,
+    "completedTasks": 16
+  },
+  {
+    "_id": "enrollment169",
+    "studentId": "student169",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-08T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 59.27,
+    "completedTasks": 15
+  },
+  {
+    "_id": "enrollment170",
+    "studentId": "student170",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-02T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 85.33,
+    "completedTasks": 15
+  },
+  {
+    "_id": "enrollment171",
+    "studentId": "student171",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-22T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 59,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment172",
+    "studentId": "student172",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-25T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 77,
+    "completedTasks": 9
+  },
+  {
+    "_id": "enrollment173",
+    "studentId": "student173",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-06T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 72.27,
+    "completedTasks": 15
+  },
+  {
+    "_id": "enrollment174",
+    "studentId": "student174",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-16T00:00:00.000Z"
+    },
+    "status": "withdrawn",
+    "averageScore": 75.67,
+    "completedTasks": 3
+  },
+  {
+    "_id": "enrollment175",
+    "studentId": "student175",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-03T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 54.71,
+    "completedTasks": 7
+  },
+  {
+    "_id": "enrollment176",
+    "studentId": "student176",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-03T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 61.83,
+    "completedTasks": 18
+  },
+  {
+    "_id": "enrollment177",
+    "studentId": "student177",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-07T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 67.67,
+    "completedTasks": 6
+  },
+  {
+    "_id": "enrollment178",
+    "studentId": "student178",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-08T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 76.17,
+    "completedTasks": 6
+  },
+  {
+    "_id": "enrollment179",
+    "studentId": "student179",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-17T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 87.06,
+    "completedTasks": 16
+  },
+  {
+    "_id": "enrollment180",
+    "studentId": "student180",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-23T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 75.87,
+    "completedTasks": 15
+  },
+  {
+    "_id": "enrollment181",
+    "studentId": "student181",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-09T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 75.55,
+    "completedTasks": 11
+  },
+  {
+    "_id": "enrollment182",
+    "studentId": "student182",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-10T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 66.35,
+    "completedTasks": 17
+  },
+  {
+    "_id": "enrollment183",
+    "studentId": "student183",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-15T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 92.63,
+    "completedTasks": 8
+  },
+  {
+    "_id": "enrollment184",
+    "studentId": "student184",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-13T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 74.24,
+    "completedTasks": 17
+  },
+  {
+    "_id": "enrollment185",
+    "studentId": "student185",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-07T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 82,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment186",
+    "studentId": "student186",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-13T00:00:00.000Z"
+    },
+    "status": "withdrawn",
+    "averageScore": 63,
+    "completedTasks": 4
+  },
+  {
+    "_id": "enrollment187",
+    "studentId": "student187",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-16T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 86.75,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment188",
+    "studentId": "student188",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-20T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 82,
+    "completedTasks": 8
+  },
+  {
+    "_id": "enrollment189",
+    "studentId": "student189",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-05T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 88.5,
+    "completedTasks": 2
+  },
+  {
+    "_id": "enrollment190",
+    "studentId": "student190",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-27T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 63.23,
+    "completedTasks": 13
+  },
+  {
+    "_id": "enrollment191",
+    "studentId": "student191",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-30T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 74.33,
+    "completedTasks": 6
+  },
+  {
+    "_id": "enrollment192",
+    "studentId": "student192",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-29T00:00:00.000Z"
+    },
+    "status": "withdrawn",
+    "averageScore": 54.5,
+    "completedTasks": 2
+  },
+  {
+    "_id": "enrollment193",
+    "studentId": "student193",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-27T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 83.1,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment194",
+    "studentId": "student194",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-18T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 64.72,
+    "completedTasks": 18
+  },
+  {
+    "_id": "enrollment195",
+    "studentId": "student195",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-16T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 80.83,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment196",
+    "studentId": "student196",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-20T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 82.9,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment197",
+    "studentId": "student197",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-10T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 74.94,
+    "completedTasks": 16
+  },
+  {
+    "_id": "enrollment198",
+    "studentId": "student198",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-01T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 81.7,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment199",
+    "studentId": "student199",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-10T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 69.37,
+    "completedTasks": 19
+  },
+  {
+    "_id": "enrollment200",
+    "studentId": "student200",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-08T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 85.15,
+    "completedTasks": 13
+  },
+  {
+    "_id": "enrollment201",
+    "studentId": "student201",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-09T00:00:00.000Z"
+    },
+    "status": "completed",
+    "averageScore": 60.6,
+    "completedTasks": 20
+  },
+  {
+    "_id": "enrollment202",
+    "studentId": "student202",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-21T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 80.5,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment203",
+    "studentId": "student203",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-21T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 65.17,
+    "completedTasks": 6
+  },
+  {
+    "_id": "enrollment204",
+    "studentId": "student204",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-21T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 57.08,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment205",
+    "studentId": "student205",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-28T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 67,
+    "completedTasks": 15
+  },
+  {
+    "_id": "enrollment206",
+    "studentId": "student206",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-05T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 82.29,
+    "completedTasks": 17
+  },
+  {
+    "_id": "enrollment207",
+    "studentId": "student207",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-14T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 64.5,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment208",
+    "studentId": "student208",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-23T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 65.8,
+    "completedTasks": 5
+  },
+  {
+    "_id": "enrollment209",
+    "studentId": "student209",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-24T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 76.8,
+    "completedTasks": 5
+  },
+  {
+    "_id": "enrollment210",
+    "studentId": "student210",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-12T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 83.17,
+    "completedTasks": 6
+  },
+  {
+    "_id": "enrollment211",
+    "studentId": "student211",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-18T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 77,
+    "completedTasks": 6
+  },
+  {
+    "_id": "enrollment212",
+    "studentId": "student212",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-25T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 68.07,
+    "completedTasks": 14
+  },
+  {
+    "_id": "enrollment213",
+    "studentId": "student213",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-09T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 54.83,
+    "completedTasks": 18
+  },
+  {
+    "_id": "enrollment214",
+    "studentId": "student214",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-26T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 77.6,
+    "completedTasks": 5
+  },
+  {
+    "_id": "enrollment215",
+    "studentId": "student215",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-22T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 85.53,
+    "completedTasks": 17
+  },
+  {
+    "_id": "enrollment216",
+    "studentId": "student216",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-21T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 78.14,
+    "completedTasks": 14
+  },
+  {
+    "_id": "enrollment217",
+    "studentId": "student217",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-06T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 75.58,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment218",
+    "studentId": "student218",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-20T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 70,
+    "completedTasks": 4
+  },
+  {
+    "_id": "enrollment219",
+    "studentId": "student219",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-17T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 60.16,
+    "completedTasks": 19
+  },
+  {
+    "_id": "enrollment220",
+    "studentId": "student220",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-11T00:00:00.000Z"
+    },
+    "status": "completed",
+    "averageScore": 76.35,
+    "completedTasks": 20
+  },
+  {
+    "_id": "enrollment221",
+    "studentId": "student221",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-02T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 62.59,
+    "completedTasks": 17
+  },
+  {
+    "_id": "enrollment222",
+    "studentId": "student222",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-13T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 68.5,
+    "completedTasks": 8
+  },
+  {
+    "_id": "enrollment223",
+    "studentId": "student223",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-26T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 57.24,
+    "completedTasks": 17
+  },
+  {
+    "_id": "enrollment224",
+    "studentId": "student224",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-04T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 81.71,
+    "completedTasks": 14
+  },
+  {
+    "_id": "enrollment225",
+    "studentId": "student225",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-03T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 84.63,
+    "completedTasks": 8
+  },
+  {
+    "_id": "enrollment226",
+    "studentId": "student226",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-15T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 79.56,
+    "completedTasks": 9
+  },
+  {
+    "_id": "enrollment227",
+    "studentId": "student227",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-28T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 79,
+    "completedTasks": 3
+  },
+  {
+    "_id": "enrollment228",
+    "studentId": "student228",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-22T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 69,
+    "completedTasks": 2
+  },
+  {
+    "_id": "enrollment229",
+    "studentId": "student229",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-10T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 86.63,
+    "completedTasks": 16
+  },
+  {
+    "_id": "enrollment230",
+    "studentId": "student230",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-24T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 75.44,
+    "completedTasks": 16
+  },
+  {
+    "_id": "enrollment231",
+    "studentId": "student231",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-27T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 84.5,
+    "completedTasks": 8
+  },
+  {
+    "_id": "enrollment232",
+    "studentId": "student232",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-04T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 68.17,
+    "completedTasks": 6
+  },
+  {
+    "_id": "enrollment233",
+    "studentId": "student233",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-17T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 52,
+    "completedTasks": 3
+  },
+  {
+    "_id": "enrollment234",
+    "studentId": "student234",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-29T00:00:00.000Z"
+    },
+    "status": "completed",
+    "averageScore": 79.45,
+    "completedTasks": 20
+  },
+  {
+    "_id": "enrollment235",
+    "studentId": "student235",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-19T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 81.26,
+    "completedTasks": 19
+  },
+  {
+    "_id": "enrollment236",
+    "studentId": "student236",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-12T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 71.67,
+    "completedTasks": 15
+  },
+  {
+    "_id": "enrollment237",
+    "studentId": "student237",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-08T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 76.05,
+    "completedTasks": 19
+  },
+  {
+    "_id": "enrollment238",
+    "studentId": "student238",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-08T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 67.2,
+    "completedTasks": 5
+  },
+  {
+    "_id": "enrollment239",
+    "studentId": "student239",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-13T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 66.14,
+    "completedTasks": 7
+  },
+  {
+    "_id": "enrollment240",
+    "studentId": "student240",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-02T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 69.33,
+    "completedTasks": 6
+  },
+  {
+    "_id": "enrollment241",
+    "studentId": "student241",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-02T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 57.6,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment242",
+    "studentId": "student242",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-13T00:00:00.000Z"
+    },
+    "status": "withdrawn",
+    "averageScore": 74.25,
+    "completedTasks": 4
+  },
+  {
+    "_id": "enrollment243",
+    "studentId": "student243",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-22T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 58.28,
+    "completedTasks": 18
+  },
+  {
+    "_id": "enrollment244",
+    "studentId": "student244",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-03T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 63.36,
+    "completedTasks": 14
+  },
+  {
+    "_id": "enrollment245",
+    "studentId": "student245",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-08T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 81.25,
+    "completedTasks": 16
+  },
+  {
+    "_id": "enrollment246",
+    "studentId": "student246",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-16T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 68,
+    "completedTasks": 7
+  },
+  {
+    "_id": "enrollment247",
+    "studentId": "student247",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-28T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 80.57,
+    "completedTasks": 14
+  },
+  {
+    "_id": "enrollment248",
+    "studentId": "student248",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-15T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 70.57,
+    "completedTasks": 7
+  },
+  {
+    "_id": "enrollment249",
+    "studentId": "student249",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-15T00:00:00.000Z"
+    },
+    "status": "completed",
+    "averageScore": 74.3,
+    "completedTasks": 20
+  },
+  {
+    "_id": "enrollment250",
+    "studentId": "student250",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-29T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 93.58,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment251",
+    "studentId": "student251",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-27T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 74.67,
+    "completedTasks": 3
+  },
+  {
+    "_id": "enrollment252",
+    "studentId": "student252",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-06T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 64,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment253",
+    "studentId": "student253",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-28T00:00:00.000Z"
+    },
+    "status": "withdrawn",
+    "averageScore": 64.75,
+    "completedTasks": 4
+  },
+  {
+    "_id": "enrollment254",
+    "studentId": "student254",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-20T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 61.67,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment255",
+    "studentId": "student255",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-28T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 68.5,
+    "completedTasks": 8
+  },
+  {
+    "_id": "enrollment256",
+    "studentId": "student256",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-30T00:00:00.000Z"
+    },
+    "status": "completed",
+    "averageScore": 85.55,
+    "completedTasks": 20
+  },
+  {
+    "_id": "enrollment257",
+    "studentId": "student257",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-15T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 61.63,
+    "completedTasks": 19
+  },
+  {
+    "_id": "enrollment258",
+    "studentId": "student258",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-18T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 81.57,
+    "completedTasks": 14
+  },
+  {
+    "_id": "enrollment259",
+    "studentId": "student259",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-26T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 82.3,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment260",
+    "studentId": "student260",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-09T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 71.07,
+    "completedTasks": 14
+  },
+  {
+    "_id": "enrollment261",
+    "studentId": "student261",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-15T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 68.5,
+    "completedTasks": 4
+  },
+  {
+    "_id": "enrollment262",
+    "studentId": "student262",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-18T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 86.92,
+    "completedTasks": 13
+  },
+  {
+    "_id": "enrollment263",
+    "studentId": "student263",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-24T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 74.71,
+    "completedTasks": 7
+  },
+  {
+    "_id": "enrollment264",
+    "studentId": "student264",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-28T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 74,
+    "completedTasks": 3
+  },
+  {
+    "_id": "enrollment265",
+    "studentId": "student265",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-21T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 57.27,
+    "completedTasks": 15
+  },
+  {
+    "_id": "enrollment266",
+    "studentId": "student266",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-25T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 53.58,
+    "completedTasks": 19
+  },
+  {
+    "_id": "enrollment267",
+    "studentId": "student267",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-23T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 71.47,
+    "completedTasks": 17
+  },
+  {
+    "_id": "enrollment268",
+    "studentId": "student268",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-18T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 62.24,
+    "completedTasks": 17
+  },
+  {
+    "_id": "enrollment269",
+    "studentId": "student269",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-17T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 60.2,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment270",
+    "studentId": "student270",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-17T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 82,
+    "completedTasks": 5
+  },
+  {
+    "_id": "enrollment271",
+    "studentId": "student271",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-22T00:00:00.000Z"
+    },
+    "status": "withdrawn",
+    "averageScore": 89,
+    "completedTasks": 2
+  },
+  {
+    "_id": "enrollment272",
+    "studentId": "student272",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-06T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 96.8,
+    "completedTasks": 5
+  },
+  {
+    "_id": "enrollment273",
+    "studentId": "student273",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-01T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 67.38,
+    "completedTasks": 8
+  },
+  {
+    "_id": "enrollment274",
+    "studentId": "student274",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-07T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 86,
+    "completedTasks": 14
+  },
+  {
+    "_id": "enrollment275",
+    "studentId": "student275",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-23T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 76.86,
+    "completedTasks": 7
+  },
+  {
+    "_id": "enrollment276",
+    "studentId": "student276",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-07T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 90.77,
+    "completedTasks": 13
+  },
+  {
+    "_id": "enrollment277",
+    "studentId": "student277",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-24T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 71,
+    "completedTasks": 4
+  },
+  {
+    "_id": "enrollment278",
+    "studentId": "student278",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-14T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 77.09,
+    "completedTasks": 11
+  },
+  {
+    "_id": "enrollment279",
+    "studentId": "student279",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-18T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 57.8,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment280",
+    "studentId": "student280",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-09T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 73.75,
+    "completedTasks": 4
+  },
+  {
+    "_id": "enrollment281",
+    "studentId": "student281",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-14T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 73,
+    "completedTasks": 4
+  },
+  {
+    "_id": "enrollment282",
+    "studentId": "student282",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-13T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 86.69,
+    "completedTasks": 13
+  },
+  {
+    "_id": "enrollment283",
+    "studentId": "student283",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-20T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 58.78,
+    "completedTasks": 9
+  },
+  {
+    "_id": "enrollment284",
+    "studentId": "student284",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-05T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 91.88,
+    "completedTasks": 8
+  },
+  {
+    "_id": "enrollment285",
+    "studentId": "student285",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-10T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 86.3,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment286",
+    "studentId": "student286",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-15T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 50.14,
+    "completedTasks": 14
+  },
+  {
+    "_id": "enrollment287",
+    "studentId": "student287",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-15T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 71.82,
+    "completedTasks": 11
+  },
+  {
+    "_id": "enrollment288",
+    "studentId": "student288",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-30T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 68.38,
+    "completedTasks": 8
+  },
+  {
+    "_id": "enrollment289",
+    "studentId": "student289",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-01T00:00:00.000Z"
+    },
+    "status": "completed",
+    "averageScore": 85.8,
+    "completedTasks": 20
+  },
+  {
+    "_id": "enrollment290",
+    "studentId": "student290",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-25T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 60.83,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment291",
+    "studentId": "student291",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-20T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 84.54,
+    "completedTasks": 13
+  },
+  {
+    "_id": "enrollment292",
+    "studentId": "student292",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-18T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 89.83,
+    "completedTasks": 12
+  },
+  {
+    "_id": "enrollment293",
+    "studentId": "student293",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-24T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 89.42,
+    "completedTasks": 19
+  },
+  {
+    "_id": "enrollment294",
+    "studentId": "student294",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-22T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 57.25,
+    "completedTasks": 16
+  },
+  {
+    "_id": "enrollment295",
+    "studentId": "student295",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-13T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 87.75,
+    "completedTasks": 8
+  },
+  {
+    "_id": "enrollment296",
+    "studentId": "student296",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-05T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 87.5,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment297",
+    "studentId": "student297",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-04T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 69.67,
+    "completedTasks": 3
+  },
+  {
+    "_id": "enrollment298",
+    "studentId": "student298",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-23T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 72.86,
+    "completedTasks": 14
+  },
+  {
+    "_id": "enrollment299",
+    "studentId": "student299",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-11T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 66.4,
+    "completedTasks": 10
+  },
+  {
+    "_id": "enrollment300",
+    "studentId": "student300",
+    "courseId": "course001",
+    "courseTitle": "Web Technologies-1",
+    "enrolledAt": {
+      "$date": "2026-09-21T00:00:00.000Z"
+    },
+    "status": "active",
+    "averageScore": 66.4,
+    "completedTasks": 5
+  }
+]

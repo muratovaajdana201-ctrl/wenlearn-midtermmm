@@ -1,0 +1,131 @@
+[
+  {
+    "_id": "course001",
+    "title": "Web Technologies-1",
+    "description": "University course covering HTML, CSS, responsive design, Bootstrap, JavaScript and jQuery.",
+    "instructorId": "instructor001",
+    "lectures": [
+      {
+        "lectureNumber": 1,
+        "title": "HTML Basics",
+        "quiz": {
+          "title": "Quiz Week 1",
+          "questionsCount": 13
+        },
+        "liveCoding": {
+          "title": "Live Coding Week 1",
+          "language": "HTML"
+        }
+      },
+      {
+        "lectureNumber": 2,
+        "title": "CSS Basics",
+        "quiz": {
+          "title": "Quiz Week 2",
+          "questionsCount": 10
+        },
+        "liveCoding": {
+          "title": "Live Coding Week 2",
+          "language": "CSS"
+        }
+      },
+      {
+        "lectureNumber": 3,
+        "title": "Flexbox and Grid",
+        "quiz": {
+          "title": "Quiz Week 3",
+          "questionsCount": 10
+        },
+        "liveCoding": {
+          "title": "Live Coding Week 3",
+          "language": "CSS"
+        }
+      },
+      {
+        "lectureNumber": 4,
+        "title": "Bootstrap and Media Queries",
+        "quiz": {
+          "title": "Quiz Week 4",
+          "questionsCount": 11
+        },
+        "liveCoding": {
+          "title": "Live Coding Week 4",
+          "language": "HTML/CSS"
+        }
+      },
+      {
+        "lectureNumber": 5,
+        "title": "Forms and Validation",
+        "quiz": {
+          "title": "Quiz Week 5",
+          "questionsCount": 10
+        },
+        "liveCoding": {
+          "title": "Live Coding Week 5",
+          "language": "HTML/JavaScript"
+        }
+      },
+      {
+        "lectureNumber": 6,
+        "title": "JavaScript Basics",
+        "quiz": {
+          "title": "Quiz Week 6",
+          "questionsCount": 11
+        },
+        "liveCoding": {
+          "title": "Live Coding Week 6",
+          "language": "JavaScript"
+        }
+      },
+      {
+        "lectureNumber": 7,
+        "title": "JavaScript DOM",
+        "quiz": {
+          "title": "Quiz Week 7",
+          "questionsCount": 10
+        },
+        "liveCoding": {
+          "title": "Live Coding Week 7",
+          "language": "JavaScript"
+        }
+      },
+      {
+        "lectureNumber": 8,
+        "title": "jQuery",
+        "quiz": {
+          "title": "Quiz Week 8",
+          "questionsCount": 11
+        },
+        "liveCoding": {
+          "title": "Live Coding Week 8",
+          "language": "JavaScript"
+        }
+      },
+      {
+        "lectureNumber": 9,
+        "title": "JavaScript Events and Objects",
+        "quiz": {
+          "title": "Quiz Week 9",
+          "questionsCount": 11
+        },
+        "liveCoding": {
+          "title": "Live Coding Week 9",
+          "language": "JavaScript"
+        }
+      },
+      {
+        "lectureNumber": 10,
+        "title": "Asynchronous JavaScript",
+        "quiz": {
+          "title": "Quiz Week 10",
+          "questionsCount": 11
+        }
+      }
+    ],
+    "finalTest": {
+      "title": "Web Technologies-1 Final Test",
+      "questionsCount": 30,
+      "maxScore": 100
+    }
+  }
+]
