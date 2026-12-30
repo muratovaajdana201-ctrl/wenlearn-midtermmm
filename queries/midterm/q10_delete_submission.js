@@ -1,3 +1,4 @@
+// Q10 (Related to workload operation 3): How can we delete an incorrect submission and recalculate student progress?
 const database = db.getSiblingDB("weblearn_midterm");
 const filter = {
     studentId: "student301",

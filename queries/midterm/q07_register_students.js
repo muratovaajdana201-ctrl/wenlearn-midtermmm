@@ -1,3 +1,4 @@
+// Q07 (Workload operation 10): How can an administrator register multiple students at once?
 const database = db.getSiblingDB("weblearn_midterm");
 const result = database.students.insertMany([
     {

@@ -1,3 +1,4 @@
+// Q06 (Workload operation 7): How can a student retrieve the final test information?
 const database = db.getSiblingDB("weblearn_midterm");
 const result = database.courses.findOne(
     {

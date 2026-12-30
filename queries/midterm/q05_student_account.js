@@ -1,3 +1,4 @@
+// Q05 (Workload operation 6): How can an administrator find a student account and its enrollment information?
 const database = db.getSiblingDB("weblearn_midterm");
 const result = database.students.aggregate([
     {

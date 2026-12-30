@@ -1,3 +1,4 @@
+// Q12 (Workload operation 5): How can we save a live coding result and update student progress?
 const database = db.getSiblingDB("weblearn_midterm");
 const filter = { studentId: "student301", courseId: "course001" };
 

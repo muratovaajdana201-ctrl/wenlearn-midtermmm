@@ -1,3 +1,4 @@
+// Q03 (Workload operation 4): Which students have an average score above 80 or have completed no more than 5 tasks?
 const database = db.getSiblingDB("weblearn_midterm");
 const result = database.enrollments.find(
     {

@@ -1,3 +1,4 @@
+// Q02 (Workload operation 2): Which quiz in Weeks 1 and 2 contains more than 10 and no more than 15 questions?
 const database = db.getSiblingDB("weblearn_midterm");
 const lectureFilter = {
     lectureNumber: {

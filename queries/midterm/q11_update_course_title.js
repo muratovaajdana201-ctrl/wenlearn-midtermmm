@@ -1,3 +1,4 @@
+// Q11 (Related to workload operation 4): How can we update a course title and keep its copies in enrollments consistent?
 const database = db.getSiblingDB("weblearn_midterm");
 const courseId = "course001";
 const course = database.courses.findOne({

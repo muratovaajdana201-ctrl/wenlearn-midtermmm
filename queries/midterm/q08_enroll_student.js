@@ -1,3 +1,4 @@
+// Q08 (Workload operation 9): How can an existing student be enrolled in a course?
 const database = db.getSiblingDB("weblearn_midterm");
 const student = database.students.findOne({
     _id: "student301"
