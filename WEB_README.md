@@ -1,7 +1,6 @@
 # WebLearn: Online Courses Website
 
-WebLearn is an online courses website for the Web Technologies-1 course at Astana IT Univers
-ity. Students read the lectures, take a quiz and do live coding tasks after each lecture.
+WebLearn is an online courses website for the Web Technologies-1 course at Astana IT University. Students read the lectures, take a quiz and do live coding tasks after each lecture.
 
 ## Group members
 1. Aidana Muratova
