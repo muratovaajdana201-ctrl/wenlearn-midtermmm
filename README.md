@@ -201,6 +201,7 @@ The dataset is intentionally not distributed equally across months.
 | Q09 | 3. Submit quiz results | Submit a quiz result |
 | Q10 | 3. Submit quiz results (correction) | Delete an incorrect submission |
 | Q11 | 4. View student progress (related) | Update a course title and its copies |
+| Q12 | 5. Submit live coding results | Save a live coding result and update progress |
 
 Run the scripts in this order on a freshly populated database. Q08 needs the student created by Q07, Q09 needs the enrollment from Q08, and Q10 deletes the submission from Q09.
 
@@ -216,6 +217,7 @@ mongosh --port 27018 --file queries/midterm/q08_enroll_student.js
 mongosh --port 27018 --file queries/midterm/q09_submit_quiz.js
 mongosh --port 27018 --file queries/midterm/q10_delete_submission.js
 mongosh --port 27018 --file queries/midterm/q11_update_course_title.js
+mongosh --port 27018 --file queries/midterm/q12_submit_live_coding.js
 ```
 
 ### Data Consistency
@@ -291,7 +293,7 @@ The diagrams explain the database structure, user operations, and interaction be
 
 ## 11. AI Usage
 
-We used AI to understand MongoDB concepts, identify errors, and learn how to organize our documentation.
+We used AI tools to understand MongoDB concepts, identify errors, learn how to organize our documentation. 
 
 ## 12. Conclusion
 
